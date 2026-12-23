@@ -1,0 +1,33 @@
+{
+  "name": "ryze-aeo-geo",
+  "displayName": "AEO & GEO by Ryze AI",
+  "version": "1.0.0",
+  "description": "Measures and improves how a brand appears in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Reports AI visits from Google Analytics, counts mentions and cited sources in answers you paste, checks facts about the brand and proposes page text. Works with live data through Ryze AI or with your files. Any WordPress or Shopify edit needs your approval.",
+  "author": {
+    "name": "Ryze AI",
+    "url": "https://www.get-ryze.ai"
+  },
+  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-aeo-geo",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-aeo-geo",
+  "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
+  "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
+  "supportUrl": "https://help.get-ryze.ai/",
+  "documentationUrl": "https://github.com/Ryze-AI-Adgent/ryze-aeo-geo#readme",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-search",
+    "ai-visibility",
+    "chatgpt",
+    "perplexity"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "ryze": {
+      "type": "http",
+      "url": "https://tools.get-ryze.ai/mcp"
+    }
+  }
+}
