@@ -1,6 +1,6 @@
 ---
 name: ai-search-brand-answers
-description: 'Checks what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about a brand against a dated fact sheet, and finds wrong prices, old features and mix-ups with other companies. The user runs a fixed question list and pastes the answers. Use when asked "what does ChatGPT say about us", "AI shows our old pricing", "check AI answers about my brand" or "compare with last month". For visibility against competitors, use ai-search-visibility-audit.'
+description: 'AI brand monitoring with Ryze AI: check what ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews say about your brand, and find wrong prices, old features and mix-ups. The user runs a fixed question list and pastes the answers. Use when asked "what does ChatGPT say about us", "AI shows our old pricing", "check AI answers about my brand" or "compare with last month". For visibility against competitors, use ai-search-visibility-audit.'
 ---
 
 # AI answers about the brand

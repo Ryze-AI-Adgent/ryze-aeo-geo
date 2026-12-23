@@ -1,6 +1,6 @@
 ---
 name: ai-search-visibility-audit
-description: 'Measures how often ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews name a brand and its competitors for one fixed list of buyer questions. Claude writes the questions, the user runs them and pastes the answers, and Claude counts. Use when asked "are we visible in ChatGPT", "does AI recommend us or our competitors", "run an AEO audit" or "make a GEO baseline". For facts AI gets wrong about the brand, use ai-search-brand-answers.'
+description: 'AI visibility audit (AEO audit, GEO audit) with Ryze AI: measure how often ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention your brand and your competitors. Claude writes the questions, the user runs them and pastes the answers, and Claude counts. Use when asked "are we visible in ChatGPT", "does AI recommend us or our competitors", "run an AEO audit" or "make a GEO baseline". For facts AI gets wrong about the brand, use ai-search-brand-answers.'
 ---
 
 # AI search visibility audit

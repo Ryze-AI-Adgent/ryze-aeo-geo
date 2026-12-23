@@ -1,6 +1,6 @@
 ---
 name: ai-search-citation-sources
-description: 'Finds the websites that ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews link to when they recommend competitors, and shows where the brand is missing and what to do there. Works from answers with source links that the user pastes or exports. Use when asked "which sites does ChatGPT cite in our market", "why is a competitor cited and we are not" or "where should we get listed for AI search". For mention rates, use ai-search-visibility-audit.'
+description: 'AI citation analysis with Ryze AI: find the websites that ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews cite for your competitors, and where your brand is missing. Works from answers with source links that the user pastes or exports. Use when asked "which sites does ChatGPT cite in our market", "why is a competitor cited and we are not" or "where should we get listed for AI search". For mention rates, use ai-search-visibility-audit.'
 ---
 
 # AI search citation sources

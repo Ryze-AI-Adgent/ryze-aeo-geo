@@ -1,6 +1,6 @@
 ---
 name: ai-search-content-optimizer
-description: 'Checks one page and proposes new text so AI engines and readers can find a direct answer in it: opening answer, question headings, facts with sources, tables and FAQ. Can save the approved text to WordPress or Shopify after a clear yes. Use when asked "optimize this page for ChatGPT", "make this article AEO friendly", "why does this page rank in Google but not appear in AI answers" or "rewrite this page for AI Overviews".'
+description: 'AEO and GEO content optimization with Ryze AI: check one page and rewrite it for AI search with a direct answer, question headings, facts with sources, tables and FAQ. Can save the approved text to WordPress or Shopify after a clear yes. Use when asked "optimize this page for ChatGPT", "make this article AEO friendly", "why does this page rank in Google but not appear in AI answers" or "rewrite this page for AI Overviews".'
 ---
 
 # AI search content optimizer

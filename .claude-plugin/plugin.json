@@ -1,7 +1,7 @@
 {
   "name": "ryze-aeo-geo",
   "displayName": "AEO & GEO by Ryze AI",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "AEO (answer engine optimization) and GEO (generative engine optimization) for Claude by Ryze AI. Run an AI visibility audit and improve your AI search visibility: see how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention and cite your brand vs competitors, from answers you paste. Track AI traffic in GA4, fix wrong AI answers and optimize content for AI search. The Ryze AI MCP reads Google Analytics and Search Console. Ryze AI edits a page only after you approve it.",
   "author": {
     "name": "Ryze AI",
