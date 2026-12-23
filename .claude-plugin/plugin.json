@@ -1,8 +1,8 @@
 {
   "name": "ryze-aeo-geo",
   "displayName": "AEO & GEO by Ryze AI",
-  "version": "1.0.1",
-  "description": "Measures and improves how a brand appears in ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews. Reports AI visits from Google Analytics, counts mentions and cited sources in answers you paste, checks facts about the brand and proposes page text. Works with live data through Ryze AI or with your files. Any WordPress or Shopify edit needs your approval.",
+  "version": "1.0.2",
+  "description": "AEO (answer engine optimization) and GEO (generative engine optimization) for Claude by Ryze AI. Run an AI visibility audit and improve your AI search visibility: see how ChatGPT, Perplexity, Gemini, Claude and Google AI Overviews mention and cite your brand vs competitors, from answers you paste. Track AI traffic in GA4, fix wrong AI answers and optimize content for AI search. The Ryze AI MCP reads Google Analytics and Search Console. Ryze AI edits a page only after you approve it.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
