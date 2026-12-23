@@ -1,6 +1,6 @@
 ---
 name: ai-search-traffic-report
-description: 'AI traffic report with Ryze AI: see visits, sales and landing pages from ChatGPT, Perplexity, Gemini, Claude and Copilot in Google Analytics 4 (GA4), with the trend per AI assistant. Shows the share of all visits, the trend per assistant and the pages that lose these visitors. Use when asked "how much traffic comes from ChatGPT", "is our AI traffic growing" or "which pages do AI assistants send people to". To see whether AI answers mention the brand, use ai-search-visibility-audit.'
+description: 'Reports the visits, sales and landing pages that ChatGPT, Perplexity, Gemini, Claude, Copilot and other AI assistants bring to a site, from Google Analytics 4. Shows the share of all visits, the trend per assistant and the pages that lose these visitors. Use when asked "how much traffic comes from ChatGPT", "is our AI traffic growing" or "which pages do AI assistants send people to". To see whether AI answers mention the brand, use ai-search-visibility-audit.'
 ---
 
 # AI search traffic report
